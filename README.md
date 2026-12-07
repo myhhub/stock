@@ -606,3 +606,7 @@ docker rmi mayanghua/instock:latest library/mariadb:latest
 股市有风险投资需谨慎，本系统只能用于学习、股票分析，投资盈亏概不负责。
 
 本系统中的表格为第三方商业控件，仅使用了评估版进行学习及测试。
+
+## Related MCP resources
+
+- [Coinbase Spot Exchange Rates MCP](https://mcpstamp.com/free-servers/coinbase-spot-exchange-rates-mcp/) provides trading agents with live crypto spot prices and exchange rates with zero API key setup.
